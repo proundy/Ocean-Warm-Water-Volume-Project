@@ -1,2 +1,4 @@
 # Ocean-Warm-Water-Volume-Project
 Journal of Climate Submission Code Repository for the Warm Water Volume Project
+Read oras5_warm_water_volume.py first, then plotwarmwater_volume.py. Analysis begins with 
+ersst_wwv_regression_detrended_projection.py, and then continues with modulation_regression_sst_pattern.py and then modulation_regression_sst_pattern_amplitude_constrained.py. The wind mechanism files run era5_wind_mechanism.py, followed by erat_wind_mod_early_late.py. The final analysis is enso_wwv_composites.py. You will need to set the data and figure directories, then the process can run itself, including data download. 
